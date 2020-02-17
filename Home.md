@@ -9,7 +9,7 @@
 
 - 输入 `help` 命令将输出简要的命令帮助信息
 
-![show_help.gif](https://www.6000tu.com/images/2020/01/17/help.gif)
+![show_help.gif](https://upload.cc/i1/2020/02/17/eu6vpH.gif)
 
 # 查看文件和切换目录
 
@@ -21,7 +21,7 @@
 - 输入 `cd 文件夹名` 命令切换工作目录，按 `TAB` 键可以自动补全路径，`.` 表示当前路径，`..`表示上级路径
 - 输入 `clear` 命令清空屏幕
  
-![show_file_info.gif](https://www.6000tu.com/images/2020/01/17/ls.gif)
+![show_file_info.gif](https://upload.cc/i1/2020/02/17/H6Su4W.gif)
 
 # 删除文件(夹)
 
@@ -30,7 +30,7 @@
 - 不允许删除含有子文件夹的文件夹
 - 同样的，可以使用 `TAB` 键补全文件(夹)名
 
-![delete_file.gif](https://www.6000tu.com/images/2020/01/17/rm.gif)
+![delete_file.gif](https://upload.cc/i1/2020/02/17/A2wlRF.gif)
 
 # 移动文件
 
@@ -38,7 +38,7 @@
 - 回车之后会显示网盘中所有的文件夹名，输入目标文件夹名回车即可
 - 文件夹名 `LanZouCloud` 表示网盘根目录
 
-![nove_file.gif](https://www.6000tu.com/images/2020/01/17/mv.gif)
+![nove_file.gif](https://upload.cc/i1/2020/02/17/iKAyNL.gif)
 
 # 重命名和设置描述信息
 
@@ -48,7 +48,7 @@
 - 注意，文件的描述信息设置以后，就不允许再次设置为空，而文件夹的描述置空就是关闭描述信息
 - CMD 控制台中不会显示文件描述信息，文件夹的描述信息也是截取前几个字符(为了美观)
 
-![rename_and_set_desc.gif](https://www.6000tu.com/images/2020/01/17/rename_desc.gif)
+![rename_and_set_desc.gif](https://upload.cc/i1/2020/02/17/Gt3Bu7.gif)
 
 # 设置提取码
 
@@ -56,7 +56,7 @@
 - 回车后会显示原提取码，此时输入新的提取码即可，输入 `off` 表示取消提取码
 - 注意，文件夹提取码长度 2-12 位，文件提取码 2-6 位
 
-![set_password.gif](https://ftp.bmp.ovh/imgs/2020/01/01707750508d3009.gif)
+![set_password.gif](https://upload.cc/i1/2020/02/17/aHrw4N.gif)
 
 # 分享文件(夹)
 
@@ -64,7 +64,7 @@
 - 文件的分享信息包括文件名、提取码、文件大小、上传时间、分享链接、完整的描述信息和下载直链(下载直链有效时间不长)
 - 文件夹的分享信息包括文件夹名、提取码、分享链接和完整描述信息，之后还会显示其中所有文件的信息(上传时间、大小、分享链接、文件名)
 
-![show_share_info.gif](https://www.6000tu.com/images/2020/01/17/share.gif)
+![show_share_info.gif](https://upload.cc/i1/2020/02/17/iUWhf3.gif)
 
 # 下载文件(夹)
 
@@ -72,7 +72,7 @@
 - 大文件分段上传时会自动在网盘创建文件夹，当下载该文件夹时，会自动合并解压出原文件
 - 下载普通文件夹时，并不会递归下载其中的子文件夹
 
-![download_by_id.gif](https://www.6000tu.com/images/2020/01/17/down1.gif)
+![download_by_id.gif](https://upload.cc/i1/2020/02/17/XWnufp.gif)
 
 # 通过链接下载文件(夹)
 
@@ -80,7 +80,7 @@
 - 如果设置了提取码，此时会要求输入文件(夹)的提取码
 - 如果文件夹中的文件也设置了提取码，且与文件夹不同，会提醒下载失败，并显示下载失败文件的分享链接。以便之后单独下载
 
-![download_by_url.gif](https://ftp.bmp.ovh/imgs/2020/01/b2cdd148b3bdc6b3.gif)
+![download_by_url.gif](https://upload.cc/i1/2020/02/17/vFau61.gif)
 
 # 上传文件(夹)
 
@@ -88,7 +88,7 @@
 - 在 Windows 下，您可以将文件(夹)直接拖入 CMD 窗口，会自动显示文件(夹)的路径
 - 上传文件夹时，只上传其中的文件，不会递归上传其下子文件夹
 
-![upload.gif](https://ftp.bmp.ovh/imgs/2020/01/c84845b064b72b39.gif)
+![upload.gif](https://upload.cc/i1/2020/02/17/ed9Nzt.gif)
 
 # 操作回收站
 - 输入 `cdrec` 命令进入回收站模式，此时 CMD 提示符变为 `LanZouCloud/Recovery >`
@@ -99,4 +99,4 @@
 - 输入 `rm 文件(夹)名` 命令彻底删除文件(夹)，注意，本操作不会要求您再次确认，回车后立即删除
 - 输入 `clean` 命令清空回收站。这是一个危险操作，需要您确认后才会执行，输入 `y` 表示确认，直接回车或者输入其它内容取消操作 
 
-![recovery_mode.gif](https://ftp.bmp.ovh/imgs/2020/01/46a090b58db05c6e.gif)
+![recovery_mode.gif](https://upload.cc/i1/2020/02/17/JLc05s.gif)
